@@ -21,7 +21,7 @@
     "@nuxthub/core": "^0.8.7",
     "drizzle-orm": "^0.37.0",
     "drizzle-zod": "^0.5.1",
-    "nuxt": "^3.14.1592",
+    "nuxt": "^3.19.0",
     "nuxt-auth-utils": "^0.5.5",
     "nuxt-emoji-picker": "1.1.0",
     "resend": "^4.0.1",
