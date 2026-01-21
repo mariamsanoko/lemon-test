@@ -39,7 +39,7 @@
     "prettier-plugin-tailwindcss": "^0.6.9",
     "typescript": "^5.7.2",
     "vue-tsc": "^2.1.10",
-    "wrangler": "^3.92.0"
+    "wrangler": "^3.114.17"
   },
   "packageManager": "pnpm@9.12.3"
 }
